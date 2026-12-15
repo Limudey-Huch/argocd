@@ -1,0 +1,13 @@
+# Instructor-only material (solutions) — never published to students
+**/instructor/
+
+# Capstones (not published yet)
+**/capstone/
+
+
+03-root-application
+04-appprojects
+05-environments-with-kustomize
+06-sync-waves-and-hooks
+07-helm-and-applicationsets
+08-operations
